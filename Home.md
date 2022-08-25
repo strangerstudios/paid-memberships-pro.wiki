@@ -1,4 +1,4 @@
-Hi There! 
+Hi there, membership mate! 
 
 This Paid Memberships Pro Wiki shares a few developer resources for the Paid Memberships Pro Platform. Below are some of the most popular developer resources:
 
